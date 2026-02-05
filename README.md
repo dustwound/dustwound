@@ -1,4 +1,4 @@
-### dustwound
+### dust & wound
 
 **dustwound** is a quiet corner for thoughts, words, and images.
 
